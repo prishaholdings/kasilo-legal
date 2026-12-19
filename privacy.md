@@ -1,6 +1,11 @@
+---
+layout: default
+title: Privacy policy
+---
+
 # Kasilo Privacy Policy
 
-DRAFT for review. Last updated: [date]
+Last updated: 19 December 2026
 
 Kasilo is made by Prisha Holdings LLC ("we"). This policy explains what Kasilo does with your information.
 
@@ -36,7 +41,15 @@ In Settings you can export your inventory as a CSV file. The file is shared only
 
 When you scan, the photo is shrunk on your phone and sent to our server. Our server sends it to an AI provider to read the items, then deletes it from our side straight after reading. If there is no connection, the photo is kept on your phone only until it can be read, and then removed.
 
-The AI provider is Anthropic. Anthropic processes the photo to return the items. Its handling of data is set out in its own policy: [link to Anthropic's privacy policy, to be checked before release].
+The AI provider is Anthropic. Anthropic processes the photo to return the items. Anthropic's privacy policy is at https://www.anthropic.com/legal/privacy. It says Anthropic keeps personal data for as long as reasonably necessary, and that in some cases, such as feedback or content flagged for policy reasons, it may use de-identified data to improve its models.
+
+Requests made through Anthropic's API are covered by Anthropic's Commercial Terms of Service. Under those terms, Anthropic may not use content sent through the API to train its models. The terms also say that data is processed under Anthropic's Data Processing Addendum.
+
+Under Anthropic's Data Processing Addendum, Anthropic keeps customer data while our agreement with it is in place, and deletes it within 30 days after that agreement ends.
+
+According to Anthropic's API data retention documentation, prompts and responses sent through the API are not kept by default. Some models are kept for 30 days. If a request is flagged for policy reasons, Anthropic may keep it for up to two years.
+
+Kasilo uses Claude Haiku 5.5. It is not on Anthropic's list of models that are kept for 30 days.
 
 ## Barcodes
 
@@ -52,7 +65,7 @@ When you scan a barcode, the barcode number is sent to Open Food Facts to find t
 
 - **Camera:** to take photos of receipts and groceries. Kasilo doesn't use the microphone.
 - **Notifications:** only if you turn on the daily reminder. You can turn it off in Kasilo's settings or in iPhone Settings.
-- **Photos:** Kasilo takes photos with the camera. It does not ask for access to your photo library. [Confirm this against the final build before submission.]
+- **Photos:** Kasilo takes photos with the camera. It does not ask for access to your photo library.
 
 ## Children
 
@@ -64,5 +77,5 @@ If this policy changes, we'll update the date above and, for important changes, 
 
 ## Contact
 
-[Contact email or web form]
-Prisha Holdings LLC, [postal address]
+Email: info@prishaholdings.com
+Prisha Holdings LLC, 164 Lockheed Dr, Coraopolis, PA 15108
